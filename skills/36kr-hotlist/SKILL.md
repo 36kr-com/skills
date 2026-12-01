@@ -1,5 +1,9 @@
 ---
 name: 36kr-hotlist
+display_name: 36氪24小时热榜
+display_name_en: 36Kr 24-Hour Trending Articles
+description_zh: 查询36氪官方24小时热门文章榜单，支持按日期获取文章排名、标题、作者、发布时间、摘要和原文链接。适用于查看36氪热榜、热门科技新闻、商业热点与创业资讯。
+description_en: Query the official 36Kr 24-hour trending article list by date, including rankings, titles, authors, publication times, summaries, and article links. Use for trending technology, business, and startup news on 36Kr.
 description: 获取36氪官方24小时热榜文章数据. Use when the user asks about 36kr hot articles, 热榜, 36kr热榜, 热门文章, 今日热榜, 最热文章, 热点资讯, 科技热榜, 创业热榜, 今天最热, 查热榜, 看热榜.
 ---
 

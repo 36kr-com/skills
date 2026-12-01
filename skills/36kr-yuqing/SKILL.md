@@ -1,5 +1,9 @@
 ---
 name: digital-sub
+display_name: 企业全情报订阅
+display_name_en: Company Intelligence Subscription
+description_zh: 查询企业名称或纯数字股票代码对应的近24小时企业舆情日报，并在缺少 kr_skills_api_key 时完成 API Key 申请、微信扫码绑定和后续查询。适用于企业全情报订阅场景；不用于创建、修改或发布企业业务数据。
+description_en: Query company news and public opinion reports for the past 24 hours by company name or numeric stock code. Handle API key registration and WeChat QR code binding when kr_skills_api_key is missing. Use for company intelligence subscriptions, not to create, modify, or publish company business data.
 description: 查询企业名称或纯数字股票代码对应的近24小时企业舆情日报，并在缺少 kr_skills_api_key 时完成 API Key 申请、微信扫码绑定和后续查询。适用于企业全情报订阅场景；不用于创建、修改或发布企业业务数据。
 metadata:
   display_name: "degital_sub / 企业全情报订阅"

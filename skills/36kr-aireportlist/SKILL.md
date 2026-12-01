@@ -1,5 +1,9 @@
 ---
 name: 36kr-aireportlist
+display_name: 36氪自助报道
+display_name_en: 36Kr Self-Service Startup Coverage
+description_zh: 查询36氪官方自助报道栏目已发布的文章，支持按日期获取标题、作者、发布时间和原文链接。适用于查看创业公司或团队的最新自助报道，不用于提交报道申请。
+description_en: Query published articles from the official 36Kr self-service startup coverage section by date, including titles, authors, publication times, and article links. Use to read coverage of startups and teams, not to submit coverage requests.
 description: 获取36氪官方自助报道栏目文章. Use when the user asks about 36kr AI报道, 自助报道, aireport, 36kr自助报道, AI寻求报道, 自助报道文章, 最新自助报道, 查看AI报道, 36kr aireport, 查自助报道, 今日自助报道, 36kr AI寻求报道栏目, 最新报道列表.
 ---
 

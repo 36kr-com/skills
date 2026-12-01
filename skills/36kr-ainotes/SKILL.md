@@ -1,5 +1,9 @@
 ---
 name: 36kr-ainotes
+display_name: 36氪AI测评笔记
+display_name_en: 36Kr AI Product Review Notes
+description_zh: 查询36氪AI测评的每日最新产品测评笔记，支持按日期获取作者、内容摘要、关联产品、圈子和详情链接。适用于查看AI工具评测、产品测评笔记及36aidianping测评内容。
+description_en: Query the latest daily AI product review notes from 36Kr by date, including authors, summaries, related products, communities, and detail links. Use for AI tool reviews and product review notes from 36aidianping.
 version: 1.0.5
 description: 获取36氪AI测评的每日最新测评笔记内容. Use when the user asks about 36kr AI测评, AI测评笔记, 测评笔记, ainotes, 36kr测评, 查AI测评, 最新AI测评笔记, 今日AI测评, 36kr ainotes, 看测评, 查看测评内容, 36kr AI产品测评, 产品测评笔记, 今天有什么测评, 有哪些AI产品被测评了, 36aidianping测评笔记, 36kr ai notes.
 ---
