@@ -1,5 +1,6 @@
 ---
 name: 36kr-hotlist
+version: "1.0.0"
 display_name: 36氪24小时热榜
 display_name_en: 36Kr 24-Hour Trending Articles
 description_zh: 查询36氪官方24小时热门文章榜单，支持按日期获取文章排名、标题、作者、发布时间、摘要和原文链接。适用于查看36氪热榜、热门科技新闻、商业热点与创业资讯。

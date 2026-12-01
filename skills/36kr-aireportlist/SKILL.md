@@ -1,5 +1,6 @@
 ---
 name: 36kr-aireportlist
+version: "1.0.0"
 display_name: 36氪自助报道
 display_name_en: 36Kr Self-Service Startup Coverage
 description_zh: 查询36氪官方自助报道栏目已发布的文章，支持按日期获取标题、作者、发布时间和原文链接。适用于查看创业公司或团队的最新自助报道，不用于提交报道申请。
