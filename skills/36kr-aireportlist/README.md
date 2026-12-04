@@ -6,7 +6,7 @@
 
 **每 2 小时同步创业公司与一线团队主动发布的最新产品与融资报道，VC / FA / 行研 / AI 尝鲜者的早期项目雷达**
 
-[![Version](https://img.shields.io/badge/Version-1.1.0-2563EB?style=flat-square)](#)
+[![Version](https://img.shields.io/badge/Version-1.0.0-2563EB?style=flat-square)](#)
 [![Auth](https://img.shields.io/badge/Auth-免鉴权公开CDN-10B981?style=flat-square)](#)
 [![Update](https://img.shields.io/badge/Update-每2小时更新_+_7天去重-8B5CF6?style=flat-square)](#)
 [![36氪AI测评](https://img.shields.io/badge/关联生态-36氪AI测评-0EA5E9?style=flat-square)](https://36aidianping.com?channel=skills)
@@ -27,7 +27,7 @@
 
 - **一手早期项目源**：精准抓取 36氪“自助报道（寻求报道）”栏目已上线文章，直击刚完成融资、刚发布新产品的创业公司与 AI 团队动态。
 - **高频更新 + 7 天去重聚合**：每 **2 小时** 自动更新最新 15 篇；内置 Python 脚本独有 **`--recent N`** 功能，一键跨多日抓取并自动去重，极度适合做“创投周报”与早期 Deal Sourcing。
-- **零依赖开箱即用**：Python 脚本仅依赖标准库（无需 `pip install` 任何第三方包），支持单日查询、近期去重汇总、JSON 输出与 **UTF-8 BOM CSV 导出**。
+- **零依赖开箱即用**：Python 脚本仅依赖标准库（无需 `pip install` 任何第三方包），支持单日查询、近期去重汇总与单日 JSON 输出。
 - **纯只读公开接口**：无需 API Key 或登录态，严格遵循数据隔离安全规范。
 
 > 说明：本技能用于**查询与浏览**已发布的自助报道文章，不用于提交报道申请。
@@ -63,9 +63,6 @@ npx skills add 36kr-com/skills --skill '*'
 python3 scripts/fetch_aireport.py                     # 查询今日自助报道
 python3 scripts/fetch_aireport.py --recent 7          # 汇总近 7 天去重项目列表
 python3 scripts/fetch_aireport.py --json              # 输出单日原始 JSON
-python3 scripts/fetch_aireport.py --csv ai.csv        # 导出今日报道到 CSV（UTF-8 BOM）
-python3 scripts/fetch_aireport.py --recent 7 --csv week.csv  # 导出近 7 天去重项目 CSV
-python3 scripts/fetch_aireport.py --recent 7 --json    # 输出近 7 天去重 JSON 数组
 ```
 
 ---
@@ -93,7 +90,7 @@ python3 scripts/fetch_aireport.py --recent 7 --json    # 输出近 7 天去重 J
 | 🚀 **36氪自助报道（当前）** | `36kr-aireportlist` | 每 2 小时同步一线创业新项目 + 7 天去重（免鉴权） | `npx skills add 36kr-com/skills --skill 36kr-aireportlist` |
 | ⭐ **[36氪 AI 测评笔记](../36kr-ainotes/README.md)** | `36kr-ainotes` | 每日 20 篇真实 AI 产品测评与产品库直达（免鉴权） | `npx skills add 36kr-com/skills --skill 36kr-ainotes` |
 | 🔥 **[36氪 24小时热榜](../36kr-hotlist/README.md)** | `36kr-hotlist` | 每小时更新全网科技/商业热点 Top 15（免鉴权） | `npx skills add 36kr-com/skills --skill 36kr-hotlist` |
-| 🛡️ **[36氪企业舆情日报](../36kr-yuqing/README.md)** | `36kr-yuqing` | 按企业名/股票代码查近 24h 舆情与情绪（微信扫码） | `npx skills add 36kr-com/skills --skill 36kr-yuqing` |
+| 🛡️ **[36氪企业舆情日报](../36kr-yuqing/README.md)** | `36kr-yuqing` | 按企业名/股票代码查近 24h 舆情与情绪（微信扫码） | `npx skills add 36kr-com/skills --skill digital-sub` |
 
 ---
 

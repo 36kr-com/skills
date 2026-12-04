@@ -24,7 +24,7 @@
 - ⭐ **AI Product Reviews (`36kr-ainotes`)** — 20 daily real-user AI tool reviews with summaries, communities, and product directory links from [36aidianping.com](https://36aidianping.com?channel=skills).
 - 🔥 **24h Tech Trending (`36kr-hotlist`)** — Hourly top 15 trending tech, business, and VC stories on 36Kr.
 - 🚀 **Startup Coverage (`36kr-aireportlist`)** — Bi-hourly self-published startup launches and funding announcements, with built-in 7-day deduplication.
-- 🛡️ **Company Sentiment (`36kr-yuqing`)** — On-demand 24-hour company public opinion and sentiment analysis by company name or numeric stock code (WeChat QR binding supported across macOS, Linux, and Windows).
+- 🛡️ **Company Sentiment (`36kr-yuqing`)** — On-demand 24-hour company public opinion and sentiment analysis by company name or numeric stock code (WeChat QR binding supported across macOS and Linux).
 
 ---
 
@@ -34,10 +34,10 @@
 
 | Skill | Slug | Version | Update Cadence | Auth | CLI / Export |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| ⭐ **[36Kr AI Product Review Notes](./skills/36kr-ainotes/README.md)** | `36kr-ainotes` | `1.1.0` | Daily (Top 20) | None (Public CDN) | Python / Shell; Python supports `--csv`, `--json` |
-| 🔥 **[36Kr 24-Hour Trending Articles](./skills/36kr-hotlist/README.md)** | `36kr-hotlist` | `1.1.0` | Hourly (Top 15) | None (Public CDN) | Python (`httpx`) / Shell; Python supports `--csv`, `--json` |
-| 🚀 **[36Kr Self-Service Startup Coverage](./skills/36kr-aireportlist/README.md)** | `36kr-aireportlist` | `1.1.0` | Every 2 hours (Top 15) | None (Public CDN) | Python / Shell; Python supports `--recent N`, `--csv`, `--json` |
-| 🛡️ **[Company Intelligence Subscription](./skills/36kr-yuqing/README.md)** | `36kr-yuqing` | `1.4.0` | Real-time 24h window | Auto API Key + WeChat QR | Inline Data URI & CLI QR viewer (macOS/Linux/Windows) |
+| ⭐ **[36Kr AI Product Review Notes](./skills/36kr-ainotes/README.md)** | `36kr-ainotes` | `1.0.5` | Daily (Top 20) | None (Public CDN) | Zero-dep Python / Shell, `--top`, `--json` |
+| 🔥 **[36Kr 24-Hour Trending Articles](./skills/36kr-hotlist/README.md)** | `36kr-hotlist` | `1.0.0` | Hourly (Top 15) | None (Public CDN) | Python (`httpx`) / Shell, `--csv`, `--json` |
+| 🚀 **[36Kr Self-Service Startup Coverage](./skills/36kr-aireportlist/README.md)** | `36kr-aireportlist` | `1.0.0` | Every 2 hours (Top 15) | None (Public CDN) | Zero-dep Python / Shell, `--recent N`, single-day `--json` |
+| 🛡️ **[Company Intelligence Subscription](./skills/36kr-yuqing/README.md)** | `36kr-yuqing` | `1.3.0` | Real-time 24h window | Auto API Key + WeChat QR | Inline Data URI & CLI QR viewer (macOS/Linux) |
 
 ---
 
@@ -62,10 +62,10 @@ npx skills add 36kr-com/skills --skill '*'
 npx skills add 36kr-com/skills --skill 36kr-ainotes
 npx skills add 36kr-com/skills --skill 36kr-hotlist
 npx skills add 36kr-com/skills --skill 36kr-aireportlist
-npx skills add 36kr-com/skills --skill 36kr-yuqing
+npx skills add 36kr-com/skills --skill digital-sub
 ```
 
-The company sentiment directory and installation name are now both `36kr-yuqing`, with shortcut `$36kr-yuqing`. Users of the former `digital-sub` name should update their installation; existing `kr_skills_api_key` values remain usable.
+The company sentiment directory is `36kr-yuqing`; its current installation name and shortcut are `digital-sub` and `$digital-sub`, as declared in `SKILL.md`.
 
 ### Other Official Channels
 - **ClawHub (Global)**: Search `36kr-ainotes`, `36kr-hotlist`, `36kr-aireportlist`, or `36kr-yuqing` on [clawhub.ai](https://clawhub.ai).

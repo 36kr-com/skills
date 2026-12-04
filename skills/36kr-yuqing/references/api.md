@@ -1,8 +1,4 @@
-# 36氪企业舆情日报 API 参考
-
-三个接口均使用公网 HTTPS、`POST` 和 `Content-Type: application/json`。请求统一携带顶层 `"partner_id": "web"`（合作方标识）。本地后端 `ReqForm` 未将其标记为必填，但公网调用统一发送，避免客户端示例分歧；不据此推断所有网关都允许省略。
-
-`gen/key` 只读取顶层 `ip`；`param.ip` 不是等价写法，可能被忽略。其余两个接口的业务字段放在 `param` 内。仅 HTTP 成功且业务 `code == 0` 时读取成功数据。
+# 企业全情报订阅 API 参考
 
 ## 日报列表
 
@@ -27,13 +23,12 @@
   "code": 0,
   "msg": "",
   "data": {
-    "url": "https://wxaurl.cn/example",
-    "qrCode": "iVBORw0KGgoAAA...",
     "itemList": [
       {
         "title": "示例文章标题",
         "publishTime": 1776607200000,
-        "property": "舆情倾向:较为正面"
+        "url": "https://example.com/company/detail",
+        "qrCode": "iVBORw0KGgoAAA..."
       }
     ]
   }
@@ -41,17 +36,7 @@
 ```
 
 查询窗口为当前时间向前 24 小时，排序为 `publish_time DESC, id DESC`。`itemList` 可能为空。
-
-| 字段 | 类型 | 说明 |
-| --- | --- | --- |
-| `data.itemList` | array | 文章列表，保持接口顺序。 |
-| `data.itemList[].title` | string | 舆情标题。 |
-| `data.itemList[].publishTime` | long | Unix 毫秒时间戳，默认按 Asia/Shanghai 展示。 |
-| `data.itemList[].property` | string | 已格式化的中文倾向，如 `舆情倾向:较为正面`。可返回显著负面、显著正面、较为负面、较为正面、中性偏正、中性偏负、未知，均带 `舆情倾向:` 前缀；不是数字枚举。 |
-| `data.url` | string | 企业详情微信小程序链接，与 `itemList` 同级，不是单篇文章链接。 |
-| `data.qrCode` | string | 企业详情二维码 Base64，与 `itemList` 同级。必须渲染为图片，并引导微信扫码查看详情。 |
-
-示例链接及截短 Base64 仅说明结构，不能用于扫码。若旧响应实际含条目级 `url` / `qrCode`，保留兼容展示；优先使用 `data` 层入口，不因 `itemList` 为空而丢弃入口。
+qrCode 或者 qrCodeBase64 这样的返回值是用户舆情二维码,需要引导用户用微信APP扫码查看具体信息.
 
 ## 申请 API Key
 
@@ -64,7 +49,9 @@
 ```json
 {
   "partner_id": "web",
-  "ip": "192.168.0.1"
+  "param": {
+    "ip": "192.168.0.1"
+  }
 }
 ```
 
@@ -103,7 +90,7 @@ API Key 格式为 `kr_{version}_{16位随机字母数字}`，版本由服务端�
     "apiKey": "kr_aa_xxxxxxxxxxxxxxxx",
     "addr": "上海",
     "deviceName": "MacBook-Pro",
-    "skillVersion": "1.4.0"
+    "skillVersion": "1.3.0"
   }
 }
 ```

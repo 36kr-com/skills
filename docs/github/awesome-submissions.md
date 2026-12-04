@@ -2,7 +2,7 @@
 
 > **核心原则**：海外开源 Awesome 清单维护者极度反感“商业广告 / 纯引流壳”。提交 PR 时**务必保持极度客观、克制、技术化**，重点突出“免费、免鉴权公开 JSON、结构化中国科技/AI 测评与企业舆情数据源”，切忌写推销语。
 
-> 本文件为 GitHub 提交文案草稿；目标平台与收录规则需在提交前核对。企业舆情目录与 CLI 安装名均为 `36kr-yuqing`。
+> 本文件为 GitHub 提交文案草稿；目标平台与收录规则需在提交前核对。企业舆情目录为 `36kr-yuqing`，当前 CLI 安装名为 `digital-sub`。
 
 ---
 
@@ -29,7 +29,7 @@
 
 ### 方案 B：若某 Awesome 仓要求按单个 Skill 逐条提交
 ```markdown
-- **[36kr-ainotes](https://github.com/36kr-com/skills/tree/main/skills/36kr-ainotes)** - Free, no-auth skill to query daily AI product review notes, communities, and product links from 36Kr AI Reviews, with adaptive card rendering, JSON output and CSV export.
+- **[36kr-ainotes](https://github.com/36kr-com/skills/tree/main/skills/36kr-ainotes)** - Free, no-auth skill to query daily AI product review notes, communities, and product links from 36Kr AI Reviews, with adaptive card rendering and JSON output.
 - **[36kr-hotlist](https://github.com/36kr-com/skills/tree/main/skills/36kr-hotlist)** - Free, no-auth skill fetching 36Kr's hourly top 15 trending China tech, business, and startup articles with historical lookup and CSV export.
 - **[36kr-aireportlist](https://github.com/36kr-com/skills/tree/main/skills/36kr-aireportlist)** - Free, no-auth skill for bi-hourly startup launches and funding coverage on 36Kr, including zero-dependency 7-day deduplication CLI.
 - **[36kr-yuqing](https://github.com/36kr-com/skills/tree/main/skills/36kr-yuqing)** - On-demand 24-hour Chinese company public opinion and sentiment monitoring skill by company name or numeric stock code.
@@ -50,10 +50,10 @@ docs: add 36kr-skills (official China tech, AI reviews & company sentiment skill
 Adds **[36kr-skills](https://github.com/36kr-com/skills)**, an official collection of 4 open-standard `SKILL.md` packages for querying structured Chinese technology, startup, AI product review, and company sentiment data.
 
 ### What's Included
-- `36kr-ainotes` — Daily AI product review notes (free, no-auth public CDN JSON, Python/Shell CLI; zero-dependency Python supports JSON and CSV export).
+- `36kr-ainotes` — Daily AI product review notes (free, no-auth public CDN JSON, zero-dep Python/Shell CLI with JSON output).
 - `36kr-hotlist` — Hourly top 15 China tech & business trending articles (free, no-auth public CDN JSON).
 - `36kr-aireportlist` — Bi-hourly startup launches & coverage with 7-day deduplication CLI (free, no-auth public CDN JSON).
-- `36kr-yuqing` — 24-hour company sentiment monitor by company name or stock code (API key + WeChat QR binding; environment setup documented for macOS/Linux/Windows).
+- `36kr-yuqing` — 24-hour company sentiment monitor by company name or stock code (API key + WeChat QR binding; environment setup documented for macOS/Linux).
 
 ### Quality & Security Checklist
 - [x] Follows the standard `SKILL.md` specification with bilingual metadata (`description_zh` / `description_en`).

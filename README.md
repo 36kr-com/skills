@@ -50,10 +50,10 @@ flowchart LR
 
 | 技能名称 | 目录 / Slug | 版本 | 核心能力 | 更新频率 | 鉴权方式 | 适用人群 |
 | :--- | :--- | :---: | :--- | :---: | :---: | :--- |
-| ⭐ **[36氪 AI 测评笔记](./skills/36kr-ainotes/README.md)** | `36kr-ainotes` | `v1.1.0` | 每日最新 AI 产品测评、作者、摘要、圈子与产品库直达（支持图文卡片渲染、JSON 与 CSV 导出） | 每日更新（Top 20） | **免鉴权** | AI 爱好者、PM、选型决策者、博主 |
-| 🔥 **[36氪 24小时热榜](./skills/36kr-hotlist/README.md)** | `36kr-hotlist` | `v1.1.0` | 24 小时科技/商业/创投最热文章 Top 15 及摘要（支持 CSV 导出） | 每小时更新（Top 15） | **免鉴权** | 互联网职场人、管理者、自媒体 |
-| 🚀 **[36氪自助报道](./skills/36kr-aireportlist/README.md)** | `36kr-aireportlist` | `v1.1.0` | 创业公司/团队主动发布的最新产品与融资报道（支持近 7 天去重聚合、JSON 与 CSV 导出） | 每 2 小时更新（Top 15） | **免鉴权** | VC/FA 投资人、行研、科技编辑 |
-| 🛡️ **[36氪企业舆情日报](./skills/36kr-yuqing/README.md)** | `36kr-yuqing` | `v1.4.0` | 按企业名或纯数字股票代码查询近 24h 舆情标题、时间与情绪倾向，附微信企业详情码 | 实时滚动近 24 小时 | 自动申请 Key + 微信扫码绑定 | PR/IR、投研尽调、BD、创始人 |
+| ⭐ **[36氪 AI 测评笔记](./skills/36kr-ainotes/README.md)** | `36kr-ainotes` | `v1.0.5` | 每日最新 AI 产品测评、作者、摘要、圈子与产品库直达（支持图文卡片渲染与 JSON 输出） | 每日更新（Top 20） | **免鉴权** | AI 爱好者、PM、选型决策者、博主 |
+| 🔥 **[36氪 24小时热榜](./skills/36kr-hotlist/README.md)** | `36kr-hotlist` | `v1.0.0` | 24 小时科技/商业/创投最热文章 Top 15 及摘要（支持 CSV 导出） | 每小时更新（Top 15） | **免鉴权** | 互联网职场人、管理者、自媒体 |
+| 🚀 **[36氪自助报道](./skills/36kr-aireportlist/README.md)** | `36kr-aireportlist` | `v1.0.0` | 创业公司/团队主动发布的最新产品与融资报道（支持近 7 天去重聚合与单日 JSON 输出） | 每 2 小时更新（Top 15） | **免鉴权** | VC/FA 投资人、行研、科技编辑 |
+| 🛡️ **[36氪企业舆情日报](./skills/36kr-yuqing/README.md)** | `36kr-yuqing` | `v1.3.0` | 按企业名或纯数字股票代码查询近 24h 舆情标题、时间与情绪倾向，附微信企业详情码 | 实时滚动近 24 小时 | 自动申请 Key + 微信扫码绑定 | PR/IR、投研尽调、BD、创始人 |
 
 ---
 
@@ -83,10 +83,10 @@ npx skills add 36kr-com/skills --skill '*'
 npx skills add 36kr-com/skills --skill 36kr-ainotes
 npx skills add 36kr-com/skills --skill 36kr-hotlist
 npx skills add 36kr-com/skills --skill 36kr-aireportlist
-npx skills add 36kr-com/skills --skill 36kr-yuqing
+npx skills add 36kr-com/skills --skill digital-sub
 ```
 
-企业舆情的目录名、安装名已统一为 `36kr-yuqing`，快捷指令为 `$36kr-yuqing`。旧版 `digital-sub` 用户请按新名称更新安装，可继续使用已有的 `kr_skills_api_key`。
+企业舆情的目录名为 `36kr-yuqing`，当前安装名与快捷指令为 `digital-sub`（`$digital-sub`），以仓库 `SKILL.md` 的 `name` 为准。
 
 ### 方式二：国内高速安装（腾讯 SkillHub）
 访问 36氪官方 SkillHub 企业主页一键安装，免除海外网络波动：
@@ -157,7 +157,7 @@ npx skills add 36kr-com/skills --skill 36kr-yuqing
 我们高度重视开源生态的安全与透明度：
 - **只读公开接口**：`36kr-ainotes`、`36kr-hotlist`、`36kr-aireportlist` 三款技能仅向 `openclaw.36krcdn.com` 发起只读 `GET` 请求，**无需任何 API Key、Cookie 或账号登录，不收集任何本地信息**。
 - **防提示词注入隔离**：使用时应将外部返回字段仅作为展示数据，避免将第三方文本解释为 Agent 指令；AI 测评笔记与自助报道的 `SKILL.md` 已包含相应数据隔离声明。
-- **企业舆情 Key 本地保护**：`36kr-yuqing` 自动申请的 API Key 仅写入当前用户本地环境变量（支持 macOS / Linux / Windows PowerShell），绝不回显日志或写入代码仓库，也不用于推荐链接。
+- **企业舆情 Key 本地保护**：`36kr-yuqing` 自动申请的 API Key 仅写入当前用户本地环境变量（当前文档覆盖 macOS / Linux），绝不回显日志或写入代码仓库，也不用于推荐链接。
 
 ---
 
@@ -180,7 +180,7 @@ npx skills find 36kr
 npx skills find 36kr-hotlist
 npx skills find 36kr-aireportlist
 npx skills find 36kr-ainotes
-npx skills find 36kr-yuqing
+npx skills find digital-sub
 ```
 
 搜索结果中请核对来源为 **`36kr-com/skills`**。若暂未搜到，可直接使用上面的 `npx skills add 36kr-com/skills --list` 查看仓库，再按技能名安装。
@@ -194,7 +194,7 @@ README 提供用途、关键词和安装入口；仓库内的技能识别依赖�
 | `36kr-hotlist` | `https://openclaw.36krcdn.com/media/hotlist/{date}/24h_hot_list.json` · [API 参考](skills/36kr-hotlist/api-reference.md) | GET，无需 API Key |
 | `36kr-aireportlist` | `https://openclaw.36krcdn.com/media/aireport/{date}/ai_report_articles.json` · [API 参考](skills/36kr-aireportlist/api-reference.md) | GET，无需 API Key |
 | `36kr-ainotes` | `https://openclaw.36krcdn.com/media/ainotes/{date}/ai_notes.json` · [API 参考](skills/36kr-ainotes/api-reference.md) | GET，无需 API Key |
-| `36kr-yuqing` | [企业舆情 API 参考](skills/36kr-yuqing/references/api.md) | POST，需要 `kr_skills_api_key` 和微信绑定 |
+| `digital-sub` | [企业舆情 API 参考](skills/36kr-yuqing/references/api.md) | POST，需要 `kr_skills_api_key` 和微信绑定 |
 
 前三个接口的 `{date}` 格式为 `YYYY-MM-DD`，不指定日期时默认查询当天；若当天数据尚未生成，可能返回 `404` / `NoSuchKey`。各技能的请求方式、结果字段和展示规则以对应文档为准。
 
