@@ -6,7 +6,7 @@
 
 **让你的 AI Agent 每天自动拉取 36氪 AI 测评最新产品实测笔记、圈子口碑与产品库直达链接**
 
-[![Version](https://img.shields.io/badge/Version-1.0.5-2563EB?style=flat-square)](#)
+[![Version](https://img.shields.io/badge/Version-1.1.0-2563EB?style=flat-square)](#)
 [![Auth](https://img.shields.io/badge/Auth-免鉴权公开CDN-10B981?style=flat-square)](#)
 [![Update](https://img.shields.io/badge/Update-每日更新_Top_20-0EA5E9?style=flat-square)](#)
 [![Website](https://img.shields.io/badge/官网-36aidianping.com-6366F1?style=flat-square)](https://36aidianping.com?channel=skills)
@@ -30,7 +30,7 @@
 - **真实一线测评数据**：每日同步 [36氪 AI 测评（36aidianping.com）](https://36aidianping.com?channel=skills) 最新发布的最多 **20 篇** AI 工具实测笔记，支持按日期查询已有数据。
 - **一笔记多维直达**：每条结果同时附带 **笔记详情页 + 所属圈子（如 `#办公辅助`、`#营销辅助`）+ 关联 AI 产品页**，一键直达对比真实口碑。
 - **零配置免鉴权**：直连官方只读 CDN 静态 JSON，无需申请 API Key、无需登录，不收集任何本地隐私。
-- **开箱即用 CLI 脚本**：附带 Python 标准库零依赖脚本与 Shell 脚本，支持按日期查询、自动 404 回退（最多 3 天）、`--top` 与 `--json`。
+- **开箱即用 CLI 脚本**：附带 Python 标准库零依赖脚本与 Shell 脚本，支持按日期查询、自动 404 回退（最多 3 天）、`--top`、`--json`，Python 脚本另支持 **UTF-8 BOM 格式 CSV 导出**。
 
 ---
 
@@ -64,6 +64,7 @@ python3 scripts/fetch_ainotes.py                  # 查询今日测评笔记（4
 python3 scripts/fetch_ainotes.py 2026-03-18       # 查询指定历史日期
 python3 scripts/fetch_ainotes.py --top 5          # 仅展示前 5 篇
 python3 scripts/fetch_ainotes.py --json           # 输出原始 JSON
+python3 scripts/fetch_ainotes.py --csv notes.csv  # 导出全量测评笔记到 CSV（UTF-8 BOM）
 ```
 
 ---
@@ -101,7 +102,7 @@ python3 scripts/fetch_ainotes.py --json           # 输出原始 JSON
 | ⭐ **36氪 AI 测评笔记（当前）** | `36kr-ainotes` | 每日 20 篇真实 AI 产品测评与产品库直达（免鉴权） | `npx skills add 36kr-com/skills --skill 36kr-ainotes` |
 | 🔥 **[36氪 24小时热榜](../36kr-hotlist/README.md)** | `36kr-hotlist` | 每小时更新全网科技/商业热点 Top 15（免鉴权） | `npx skills add 36kr-com/skills --skill 36kr-hotlist` |
 | 🚀 **[36氪自助报道](../36kr-aireportlist/README.md)** | `36kr-aireportlist` | 每 2 小时同步一线创业新项目 + 7 天去重（免鉴权） | `npx skills add 36kr-com/skills --skill 36kr-aireportlist` |
-| 🛡️ **[36氪企业舆情日报](../36kr-yuqing/README.md)** | `36kr-yuqing` | 按企业名/股票代码查近 24h 舆情与情绪（微信扫码） | `npx skills add 36kr-com/skills --skill digital-sub` |
+| 🛡️ **[36氪企业舆情日报](../36kr-yuqing/README.md)** | `36kr-yuqing` | 按企业名/股票代码查近 24h 舆情与情绪（微信扫码） | `npx skills add 36kr-com/skills --skill 36kr-yuqing` |
 
 ---
 
