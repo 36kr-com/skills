@@ -1,42 +1,171 @@
-# 36kr Skills · 36氪 Agent Skills
+<div align="center">
 
-[36氪（36kr）](https://36kr.com) 的 AI Agent 技能集合，提供 **24 小时热榜、科技与创业资讯、自助报道、AI 产品测评笔记、企业舆情日报** 查询。通过 [Skills CLI](https://github.com/vercel-labs/skills) 安装，可供 Claude Code、Codex、Cursor、OpenClaw 等支持 Agent Skills 的助手使用。
+![36Kr Official Agent Skills](./assets/hero-banner.png)
 
-Agent skills for **36kr (36氪)**: query trending Chinese tech and startup news, self-service startup coverage, AI product reviews, and company news and public opinion reports. Discover with **find-skills** / `npx skills find`, or install directly from **[36kr-com/skills](https://github.com/36kr-com/skills)**.
+# 36Kr Official Agent Skills（36氪官方 AI 技能套件）
 
-## 快速安装 / Installation
+**给你的 AI Agent 装上中文科技、创投、AI 产品测评与企业舆情大脑**
 
-需要已安装 Node.js 和 npm（提供 `npx`）；版本要求见 [Skills CLI 文档](https://github.com/vercel-labs/skills#install-a-skill)。
+[![Skills](https://img.shields.io/badge/Agent_Skills-4_Official_Packages-2563EB?style=flat-square&logo=github)](https://github.com/36kr-com/skills)
+[![36氪AI测评](https://img.shields.io/badge/36氪AI测评-36aidianping.com-0EA5E9?style=flat-square)](https://36aidianping.com?channel=skills)
+[![No Auth](https://img.shields.io/badge/3_CDN_Skills-免鉴权免费调用-10B981?style=flat-square)](#skills-matrix)
+[![Compatible](https://img.shields.io/badge/适配-OpenClaw%20|%20Claude%20Code%20|%20Cursor%20|%20Codex-6366F1?style=flat-square)](#quick-install)
 
-```bash
-# 查看仓库内可用技能，不安装
-npx skills add 36kr-com/skills --list
+[简体中文](./README.md) · [English](./README_EN.md) · [36氪 AI 测评官网](https://36aidianping.com?channel=skills) · [腾讯 SkillHub 企业页](https://skillhub.cn/enterprise/org-dmjyyf9r)
 
-# 交互选择技能与目标 Agent
-npx skills add 36kr-com/skills
+</div>
 
-# 安装单个技能
-npx skills add 36kr-com/skills --skill 36kr-hotlist
-npx skills add 36kr-com/skills --skill 36kr-aireportlist
-npx skills add 36kr-com/skills --skill 36kr-ainotes
-npx skills add 36kr-com/skills --skill digital-sub
+---
 
-# 安装全部技能（保留引号，避免 Shell 展开星号）
-npx skills add 36kr-com/skills --skill '*'
+## ✨ 为什么选择 36Kr Official Agent Skills？
+
+在 AI Agent 时代，不需要再手动刷十几个网页收集科技与 AI 动态。**36氪官方 Agent Skills** 遵循开放的 `SKILL.md` 标准，让你在 **OpenClaw、Claude Code、Cursor、Codex、Trae、QClaw、飞书/钉钉 AI 助手** 中，仅用一句自然语言即可实时接入 36氪官方数据流：
+
+- 🔥 **看大势**：每小时刷新全网科技、商业、创投 24 小时综合热榜 Top 15
+- 🚀 **挖新品**：每 2 小时同步一线创业团队主动发布的新项目与融资进展，支持近 7 天去重汇总
+- ⭐ **做选型**：每日精选 20 篇真实用户的 **AI 工具深度测评笔记**，直达产品库与圈子讨论（`36aidianping.com`）
+- 🛡️ **查风控**：输入企业名称或股票代码，实时查询近 24 小时企业舆情与情绪倾向，支持微信扫码查看完整企业详情
+
+---
+
+## 🗺️ 四合一商业与 AI 情报闭环
+
+![四合一商业与AI情报闭环](./assets/demo-combo-workflow.png)
+
+```mermaid
+flowchart LR
+    A["🔥 1. 看大势<br/>36kr-hotlist<br/>每小时更新·24h热榜"] --> B["🚀 2. 挖新品<br/>36kr-aireportlist<br/>每2小时·创投自助报道"]
+    B --> C["⭐ 3. 做选型<br/>36kr-ainotes<br/>每日20篇·AI产品真实测评"]
+    C --> D["🛡️ 4. 查风控<br/>36kr-yuqing<br/>近24h企业舆情·微信扫码"]
+    C ==> E["🌐 36氪 AI 测评平台<br/>36aidianping.com"]
 ```
 
-默认安装到当前项目；需要跨项目使用时，在命令末尾添加 `-g`。
+---
 
-## 技能目录 / Available Skills
+<a id="skills-matrix"></a>
 
-| 技能（安装名） | 功能 / Capability | 相关关键词 / Keywords |
-| --- | --- | --- |
-| [36kr-hotlist](skills/36kr-hotlist/SKILL.md) | 36氪 24 小时热门文章榜单，每小时更新 / Trending articles | 36氪热榜、今日热榜、科技新闻、创业资讯、hotlist、trending news、tech news、startup news |
-| [36kr-aireportlist](skills/36kr-aireportlist/SKILL.md) | 自助报道栏目最新文章，每 2 小时更新 / Self-service startup coverage | 自助报道、AI 寻求报道、创业公司报道、aireport、startup coverage |
-| [36kr-ainotes](skills/36kr-ainotes/SKILL.md) | AI 产品测评笔记，每日更新 / AI product reviews | AI 测评、测评笔记、AI 产品评测、36aidianping、ainotes、AI reviews、product reviews |
-| [digital-sub（36kr-yuqing）](skills/36kr-yuqing/SKILL.md) | 按企业名称或股票代码查询近 24 小时舆情日报 / Company public opinion reports | 企业舆情、公司新闻、舆情日报、企业全情报订阅、yuqing、company intelligence、public opinion |
+## 📦 四合一技能矩阵
 
-企业舆情技能的目录名是 `36kr-yuqing`，当前 `SKILL.md` 中的 `name` 是 **`digital-sub`**。使用 `--skill` 安装时请填写 `digital-sub`。
+点击技能名称可查看各自独立的详细文档与脚本说明：
+
+| 技能名称 | 目录 / Slug | 版本 | 核心能力 | 更新频率 | 鉴权方式 | 适用人群 |
+| :--- | :--- | :---: | :--- | :---: | :---: | :--- |
+| ⭐ **[36氪 AI 测评笔记](./skills/36kr-ainotes/README.md)** | `36kr-ainotes` | `v1.0.5` | 每日最新 AI 产品测评、作者、摘要、圈子与产品库直达（支持图文卡片渲染与 JSON 输出） | 每日更新（Top 20） | **免鉴权** | AI 爱好者、PM、选型决策者、博主 |
+| 🔥 **[36氪 24小时热榜](./skills/36kr-hotlist/README.md)** | `36kr-hotlist` | `v1.0.0` | 24 小时科技/商业/创投最热文章 Top 15 及摘要（支持 CSV 导出） | 每小时更新（Top 15） | **免鉴权** | 互联网职场人、管理者、自媒体 |
+| 🚀 **[36氪自助报道](./skills/36kr-aireportlist/README.md)** | `36kr-aireportlist` | `v1.0.0` | 创业公司/团队主动发布的最新产品与融资报道（支持近 7 天去重聚合与单日 JSON 输出） | 每 2 小时更新（Top 15） | **免鉴权** | VC/FA 投资人、行研、科技编辑 |
+| 🛡️ **[36氪企业舆情日报](./skills/36kr-yuqing/README.md)** | `36kr-yuqing` | `v1.3.0` | 按企业名或纯数字股票代码查询近 24h 舆情标题、时间与情绪倾向，附微信企业详情码 | 实时滚动近 24 小时 | 自动申请 Key + 微信扫码绑定 | PR/IR、投研尽调、BD、创始人 |
+
+---
+
+## 🖼️ 对话效果预览
+
+### 1. 每日 AI 产品测评图文卡片（`36kr-ainotes`）
+![36氪AI测评笔记对话渲染效果](./assets/demo-ainotes-card.png)
+
+### 2. 科技热榜 & 创业新项目双引擎信息流（`36kr-hotlist` + `36kr-aireportlist`）
+![热榜与自助报道双引擎输出示意](./assets/demo-hotlist-aireport.png)
+
+### 3. 企业近 24 小时舆情与情绪监控（`36kr-yuqing`）
+![企业舆情日报查询效果示意](./assets/demo-yuqing-flow.png)
+
+---
+
+<a id="quick-install"></a>
+
+## ⚡ 30 秒极速安装
+
+### 方式一：命令行一键安装全部 4 个技能（推荐）
+```bash
+# 一次性安装全部 4 个 36氪官方技能
+npx skills add 36kr-com/skills --skill '*'
+
+# 或按需安装单个技能
+npx skills add 36kr-com/skills --skill 36kr-ainotes
+npx skills add 36kr-com/skills --skill 36kr-hotlist
+npx skills add 36kr-com/skills --skill 36kr-aireportlist
+npx skills add 36kr-com/skills --skill digital-sub
+```
+
+企业舆情的目录名为 `36kr-yuqing`，当前安装名与快捷指令为 `digital-sub`（`$digital-sub`），以仓库 `SKILL.md` 的 `name` 为准。
+
+### 方式二：国内高速安装（腾讯 SkillHub）
+访问 36氪官方 SkillHub 企业主页一键安装，免除海外网络波动：
+👉 **[https://skillhub.cn/enterprise/org-dmjyyf9r](https://skillhub.cn/enterprise/org-dmjyyf9r)**
+
+### 方式三：OpenClaw 官方商店（ClawHub）
+在 **[ClawHub](https://clawhub.ai)** 中直接搜索 `36kr-ainotes`、`36kr-hotlist`、`36kr-aireportlist` 或 `36kr-yuqing` 点击安装。
+
+### 方式四：对话中一句话安装
+在支持技能发现的 AI Agent 对话框中直接输入：
+> “帮我从官方仓库 `36kr-com/skills` 安装 `36kr-ainotes` 和 `36kr-hotlist` 技能”
+
+---
+
+## 🧩 即抄即用：4 大高价值「组合打法」Prompt 模板
+
+安装完成后，直接把下面任意一段提示词发给你的 AI Agent（或设为每日定时任务），立刻跑出高价值工作流：
+
+### ☀️ 组合 1：每日科技与 AI 晨报自动机（适合职场人 / PM / 管理者）
+> **涉及技能**：`36kr-hotlist` + `36kr-ainotes` + `36kr-aireportlist`
+```text
+请帮我生成今天的《36氪科技与 AI 晨报》：
+1. 调用 36kr-hotlist 提取今日 Top 5 最值得关注的科技与商业热点，每条给出一句话核心结论；
+2. 调用 36kr-ainotes 精选 5 篇今日最新 AI 产品测评笔记，按场景分类并保留详情与产品链接；
+3. 调用 36kr-aireportlist 挑出 3 个最新的 AI/硬科技创业项目。
+最后按“行业风向 / 今日必测 AI 工具 / 新锐项目”三段排版输出。
+```
+
+### 🛡️ 组合 2：AI 工具采购与选型避坑尽调（适合企业采购 / 研发负责人 / PM）
+> **涉及技能**：`36kr-ainotes` + `36kr-yuqing`
+```text
+我们团队正在评估引入某款 AI 办公工具：
+1. 先调用 36kr-ainotes 查询近期与“办公辅助 / 效率工具”相关的真实测评笔记，汇总优缺点与产品页链接；
+2. 再调用 36kr-yuqing 查询该产品背后研发公司近 24 小时的企业舆情与情绪倾向；
+3. 综合产品实测口碑与公司近期舆情，输出一份简明的《AI 工具引入评估简报》。
+```
+
+### 🚀 组合 3：VC / FA / 行研每日一键扫项目流（适合投资人 / 行业研究员）
+> **涉及技能**：`36kr-aireportlist` + `36kr-yuqing` + `36kr-ainotes`
+```text
+帮我做今日早期项目扫描：
+1. 调用 36kr-aireportlist 查看今日最新自助报道项目（或用脚本汇总近 7 天），筛选出 AI 与硬科技方向；
+2. 针对排名最靠前的 2 家公司，调用 36kr-yuqing 核查近 24 小时全网舆情底细；
+3. 调用 36kr-ainotes 查看同赛道是否已有相关 AI 产品测评笔记与用户评价。
+```
+
+### ✍️ 组合 4：科技自媒体 / AI 博主爆款选题库（适合内容创作者）
+> **涉及技能**：`36kr-hotlist` + `36kr-ainotes` + `36kr-aireportlist`
+```text
+结合 36kr-hotlist 的当日热榜、36kr-ainotes 的最新 AI 产品实测和 36kr-aireportlist 的小众新项目，
+帮我策划 5 个适合公众号/小红书发布的 AI 科技爆款选题，每个选题给出：推荐标题、切入角度和可引用的 36氪原始素材链接。
+```
+
+---
+
+## 🌟 探索更多：36氪 AI 测评生态（36aidianping.com）
+
+如果你希望在网页端浏览更完整的 AI 工具图谱、历史深度实测与真实用户圈子讨论，欢迎访问 36氪旗下专业 AI 产品测评社区：
+
+- 🔍 **逛真实测评 & 找好用的 AI 工具** → **[访问 36氪 AI 测评官网](https://36aidianping.com?channel=skills)**
+- 🚀 **你是 AI 产品开发者 / 创业团队？** → 欢迎前往 **[36氪 AI 测评](https://36aidianping.com?channel=skills)** 展示你的 AI 产品、收获一线用户的真实测评与圈子反馈
+- 📈 **查看完整 24h 科技热榜与自助报道** → [36氪热榜](https://36kr.com/hot-list/catalog?channel=skills) · [36氪自助报道栏目](https://36kr.com/information/aireport/?channel=skills)
+
+---
+
+## 🔒 安全与隐私透明说明
+
+我们高度重视开源生态的安全与透明度：
+- **只读公开接口**：`36kr-ainotes`、`36kr-hotlist`、`36kr-aireportlist` 三款技能仅向 `openclaw.36krcdn.com` 发起只读 `GET` 请求，**无需任何 API Key、Cookie 或账号登录，不收集任何本地信息**。
+- **防提示词注入隔离**：使用时应将外部返回字段仅作为展示数据，避免将第三方文本解释为 Agent 指令；AI 测评笔记与自助报道的 `SKILL.md` 已包含相应数据隔离声明。
+- **企业舆情 Key 本地保护**：`36kr-yuqing` 自动申请的 API Key 仅写入当前用户本地环境变量（当前文档覆盖 macOS / Linux），绝不回显日志或写入代码仓库，也不用于推荐链接。
+
+---
+
+<div align="center">
+  Made with ❤️ by <b>36Kr（36氪）</b> · Powered by <a href="https://36aidianping.com?channel=skills">36氪 AI 测评</a>
+</div>
+
+---
 
 ## 查找技能 / Find Skills
 
@@ -58,50 +187,6 @@ npx skills find digital-sub
 
 README 提供用途、关键词和安装入口；仓库内的技能识别依赖各目录的 `SKILL.md`（含 `name`、`description`）。根据 [skills.sh FAQ](https://skills.sh/docs/faq)，榜单收录和排名与用户通过 CLI 安装产生的匿名统计有关，因此更新 README 不代表搜索目录会立即收录或更新排名。
 
-## 使用场景 / Usage Examples
-
-安装后，在支持技能的 Agent 中用自然语言描述需求。
-
-### 36kr-hotlist · 36氪 24 小时热榜
-
-查看热门科技、商业与创业文章，返回排名、标题、作者、发布时间、文章摘要和原文链接。支持按日期查询，每次最多 15 篇。
-
-```text
-36氪今天的热榜有什么？
-看看今天最火的科技和创业文章。
-What's trending on 36kr today?
-```
-
-### 36kr-aireportlist · 自助报道
-
-查看创业公司或团队向 36氪寻求报道的栏目文章，返回标题、作者、发布时间和原文链接。支持按日期查询，每次最多 15 篇；用于读取已发布报道。
-
-```text
-查一下 36氪最新自助报道。
-最近有哪些创业团队的自助报道文章？
-Show me the latest self-service startup coverage on 36kr.
-```
-
-### 36kr-ainotes · AI 产品测评笔记
-
-查看 [36氪 AI 测评](https://36aidianping.com) 的最新笔记，包含作者、内容摘要、关联产品、圈子和详情链接。支持按日期查询，每次最多 20 篇。
-
-```text
-36氪今天有哪些 AI 产品测评笔记？
-看看最新的 AI 工具评测。
-Show me the latest AI product review notes from 36kr.
-```
-
-### digital-sub · 企业舆情日报 / 36kr-yuqing
-
-输入企业名称或不带交易所前缀的纯数字股票代码，查询近 24 小时的企业舆情，展示标题、时间、舆情倾向和详情入口。需要 API Key 和微信扫码绑定；缺少 Key 时，技能会引导申请和绑定。
-
-```text
-查询比亚迪近 24 小时的企业舆情。
-查看股票代码 002594 对应公司的舆情日报。
-Get the company news and public opinion report for BYD over the last 24 hours.
-```
-
 ## 数据来源与使用条件 / Data Sources
 
 | 技能 | 数据接口 / 文档 | 访问条件 |
@@ -113,15 +198,9 @@ Get the company news and public opinion report for BYD over the last 24 hours.
 
 前三个接口的 `{date}` 格式为 `YYYY-MM-DD`，不指定日期时默认查询当天；若当天数据尚未生成，可能返回 `404` / `NoSuchKey`。各技能的请求方式、结果字段和展示规则以对应文档为准。
 
-## 项目结构 / Repository Structure
+## GitHub 上线物料
 
-```text
-skills/
-├── 36kr-hotlist/          # 24 小时热榜：SKILL.md、API 文档、示例、Python / Shell 脚本
-├── 36kr-aireportlist/     # 自助报道：SKILL.md、API 文档、示例、Python / Shell 脚本
-├── 36kr-ainotes/          # AI 测评笔记：SKILL.md、API 文档、示例、Python / Shell 脚本
-└── 36kr-yuqing/           # 企业舆情（name: digital-sub）：SKILL.md、references/、agents/
-```
+Awesome 清单条目与 PR 草稿见 [提交文案](docs/github/awesome-submissions.md)。
 
 ## 反馈与贡献 / Feedback & Contributions
 
