@@ -103,7 +103,7 @@ API Key 格式为 `kr_{version}_{16位随机字母数字}`，版本由服务端�
     "apiKey": "kr_aa_xxxxxxxxxxxxxxxx",
     "addr": "上海",
     "deviceName": "MacBook-Pro",
-    "skillVersion": "1.4.0"
+    "skillVersion": "1.4.2"
   }
 }
 ```

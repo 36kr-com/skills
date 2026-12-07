@@ -1,14 +1,36 @@
 ---
 name: 36kr-yuqing
-version: "1.4.0"
+version: "1.4.2"
 display_name: 36氪企业舆情日报
-display_name_en: Company Intelligence Subscription
+display_name_en: "Company Intelligence Subscription"
 description_zh: 查询企业名称或纯数字股票代码对应的近24小时企业舆情日报，并在缺少 kr_skills_api_key 时完成 API Key 申请、微信扫码绑定和后续查询。适用于企业全情报订阅场景；不用于创建、修改或发布企业业务数据。
 description_en: Query company news and public opinion reports for the past 24 hours by company name or numeric stock code. Handle API key registration and WeChat QR code binding when kr_skills_api_key is missing. Use for company intelligence subscriptions, not to create, modify, or publish company business data.
-description: 查询企业名称或纯数字股票代码对应的近24小时企业舆情日报，并在缺少 kr_skills_api_key 时完成 API Key 申请、微信扫码绑定和后续查询。适用于企业全情报订阅场景；不用于创建、修改或发布企业业务数据。
+description: "Query 24-hour Chinese company news and public opinion sentiment by company name or numeric stock code, with guided WeChat QR binding across macOS, Linux, and Windows."
 metadata:
   display_name: "36氪企业舆情日报 / 企业全情报订阅"
-  version: "1.4.0"
+  version: "1.4.2"
+---
+
+# Company Intelligence Subscription
+
+Turn your AI agent into an on-demand **24-hour Chinese company sentiment monitor**. Query any company by name or numeric stock code to receive timestamped news headlines, Chinese sentiment polarity labels, and a WeChat Mini Program QR code for full enterprise details.
+
+### Key Features
+- **Precision Company Lookup**: Search by Chinese company name or numeric stock code (no exchange prefix required) over a rolling 24-hour window.
+- **Sentiment Classification**: Displays structured Chinese sentiment polarity (e.g., strongly positive, moderately positive, neutral-negative, strongly negative) in `Asia/Shanghai` time.
+- **Guided Key & WeChat QR Flow**: Automatically requests and persists `kr_skills_api_key` to the current user's local environment, displays an inline or CLI WeChat binding QR code, and handles one-time key renewal.
+- **Cross-Platform Support**: Full persistence and QR rendering support for **macOS, Linux, and Windows PowerShell**.
+
+### Example Prompts
+- *"Use $36kr-yuqing to check 24-hour public sentiment for Kingsoft Office."*
+- *"Run a 24h sentiment pulse on stock code 600519."*
+
+### Composable Workflows
+- **AI Vendor Due Diligence**: Pair `36kr-yuqing` with `36kr-ainotes` ([36aidianping.com](https://36aidianping.com?channel=skills)) to evaluate both hands-on AI tool quality and the vendor company's latest public sentiment.
+
+### Security
+- Official HTTPS gateway (`gateway.36kr.com`) with no browser cookie requirements. `kr_skills_api_key` is stored strictly in the current user's local environment variable and never echoed to logs or git files.
+
 ---
 
 # 36氪企业舆情日报（企业全情报订阅）
@@ -56,7 +78,7 @@ metadata:
 对新申请的 Key 调用无登录态接口 `POST https://gateway.36kr.com/api/pms/skills/auth/qrCode`：
 
 ```json
-{"partner_id":"web","param":{"apiKey":"<api-key>","skillVersion":"1.4.0"}}
+{"partner_id":"web","param":{"apiKey":"<api-key>","skillVersion":"1.4.2"}}
 ```
 
 成功响应读取 `data.bound`、`data.qrCodeBase64` 和 `data.expireTime`：`bound == true` 表示已经绑定，可跳过扫码；`bound == false` 时展示 `qrCodeBase64`。完整字段和错误语义见 [API 参考](references/api.md)。

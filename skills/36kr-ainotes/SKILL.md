@@ -1,11 +1,37 @@
 ---
 name: 36kr-ainotes
 display_name: 36氪AI测评笔记
-display_name_en: 36Kr AI Product Review Notes
+display_name_en: "36Kr AI Product Review Notes"
 description_zh: 查询36氪AI测评的每日最新产品测评笔记，支持按日期获取作者、内容摘要、关联产品、圈子和详情链接。适用于查看AI工具评测、产品测评笔记及36aidianping测评内容。
 description_en: Query the latest daily AI product review notes from 36Kr by date, including authors, summaries, related products, communities, and detail links. Use for AI tool reviews and product review notes from 36aidianping.
-version: "1.1.0"
-description: 获取36氪AI测评的每日最新测评笔记内容. Use when the user asks about 36kr AI测评, AI测评笔记, 测评笔记, ainotes, 36kr测评, 查AI测评, 最新AI测评笔记, 今日AI测评, 36kr ainotes, 看测评, 查看测评内容, 36kr AI产品测评, 产品测评笔记, 今天有什么测评, 有哪些AI产品被测评了, 36aidianping测评笔记, 36kr ai notes.
+version: "1.1.4"
+description: "Free, no-auth daily feed of 20 real-user AI product review notes, communities, and product links from 36Kr AI Reviews (`36aidianping.com`)."
+---
+
+# 36Kr AI Product Review Notes
+
+Give your AI agent daily access to hands-on Chinese AI product reviews from **36Kr AI Reviews (`36aidianping.com`)**—completely free, read-only, and zero authentication required.
+
+### Key Features
+- **20 Daily Real-User Reviews**: Fetches up to 20 published AI tool reviews per day, with permanent historical date lookup.
+- **Rich Structured Links**: Returns note titles, authors, summaries, cover images, topic communities (e.g., Productivity, Marketing), and direct AI product directory links.
+- **Adaptive Rendering**: Outputs visual cards in rich-media chat environments and clean inline lists in plain-text terminals.
+- **Zero-Dependency CLI & CSV Export**: Bundled Python 3 standard-library and Shell scripts supporting date fallback, `--top`, `--json`, and UTF-8 BOM `--csv` export.
+
+### Example Prompts
+- *"What new AI products were reviewed on 36Kr today?"*
+- *"Fetch today's 36kr-ainotes and filter for productivity AI tools."*
+- *"Show 36Kr AI review notes from 2026-03-18 and summarize the top 5."*
+
+### Composable Workflows
+- **AI Tool Evaluation + Vendor Risk Check**: Pair `36kr-ainotes` with `36kr-yuqing` (Company Intelligence Subscription) to cross-check hands-on tool reviews against the vendor's 24-hour public sentiment.
+- **Daily China Tech & AI Digest**: Combine with `36kr-hotlist` and `36kr-aireportlist` for an automated morning briefing.
+
+### Security
+- Read-only public CDN (`openclaw.36krcdn.com`), no API keys or cookies required, with strict prompt-injection data isolation.
+
+Explore full reviews and product benchmarks at **[36aidianping.com](https://36aidianping.com?channel=skills)**.
+
 ---
 
 # 36kr AI 测评笔记查询

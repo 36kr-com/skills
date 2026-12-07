@@ -34,10 +34,10 @@
 
 | Skill | Slug | Version | Update Cadence | Auth | CLI / Export |
 | :--- | :--- | :---: | :---: | :---: | :--- |
-| ⭐ **[36Kr AI Product Review Notes](./skills/36kr-ainotes/README.md)** | `36kr-ainotes` | `1.1.0` | Daily (Top 20) | None (Public CDN) | Python / Shell; Python supports `--csv`, `--json` |
-| 🔥 **[36Kr 24-Hour Trending Articles](./skills/36kr-hotlist/README.md)** | `36kr-hotlist` | `1.1.0` | Hourly (Top 15) | None (Public CDN) | Python (`httpx`) / Shell; Python supports `--csv`, `--json` |
-| 🚀 **[36Kr Self-Service Startup Coverage](./skills/36kr-aireportlist/README.md)** | `36kr-aireportlist` | `1.1.0` | Every 2 hours (Top 15) | None (Public CDN) | Python / Shell; Python supports `--recent N`, `--csv`, `--json` |
-| 🛡️ **[Company Intelligence Subscription](./skills/36kr-yuqing/README.md)** | `36kr-yuqing` | `1.4.0` | Real-time 24h window | Auto API Key + WeChat QR | Inline Data URI & CLI QR viewer (macOS/Linux/Windows) |
+| ⭐ **[36Kr AI Product Review Notes](./skills/36kr-ainotes/README.md)** | `36kr-ainotes` | `1.1.4` | Daily (Top 20) | None (Public CDN) | Python / Shell; Python supports `--csv`, `--json` |
+| 🔥 **[36Kr 24-Hour Trending Articles](./skills/36kr-hotlist/README.md)** | `36kr-hotlist` | `1.1.4` | Hourly (Top 15) | None (Public CDN) | Python (`httpx`) / Shell; Python supports `--csv`, `--json` |
+| 🚀 **[36Kr Self-Service Startup Coverage](./skills/36kr-aireportlist/README.md)** | `36kr-aireportlist` | `1.1.4` | Every 2 hours (Top 15) | None (Public CDN) | Python / Shell; Python supports `--recent N`, `--csv`, `--json` |
+| 🛡️ **[Company Intelligence Subscription](./skills/36kr-yuqing/README.md)** | `36kr-yuqing` | `1.4.2` | Real-time 24h window | Auto API Key + WeChat QR | Inline Data URI & CLI QR viewer (macOS/Linux/Windows) |
 
 ---
 

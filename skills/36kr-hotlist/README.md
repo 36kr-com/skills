@@ -6,7 +6,7 @@
 
 **每小时自动同步 36氪官方 24 小时综合热榜 Top 15，让你的 AI 随时掌握科技、商业与创投风向**
 
-[![Version](https://img.shields.io/badge/Version-1.1.0-2563EB?style=flat-square)](#)
+[![Version](https://img.shields.io/badge/Version-1.1.4-2563EB?style=flat-square)](#)
 [![Auth](https://img.shields.io/badge/Auth-免鉴权公开CDN-10B981?style=flat-square)](#)
 [![Update](https://img.shields.io/badge/Update-每小时更新_Top_15-F97316?style=flat-square)](#)
 [![36氪AI测评](https://img.shields.io/badge/关联生态-36氪AI测评-0EA5E9?style=flat-square)](https://36aidianping.com?channel=skills)

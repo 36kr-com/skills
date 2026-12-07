@@ -6,7 +6,7 @@
 
 **每 2 小时同步创业公司与一线团队主动发布的最新产品与融资报道，VC / FA / 行研 / AI 尝鲜者的早期项目雷达**
 
-[![Version](https://img.shields.io/badge/Version-1.1.0-2563EB?style=flat-square)](#)
+[![Version](https://img.shields.io/badge/Version-1.1.4-2563EB?style=flat-square)](#)
 [![Auth](https://img.shields.io/badge/Auth-免鉴权公开CDN-10B981?style=flat-square)](#)
 [![Update](https://img.shields.io/badge/Update-每2小时更新_+_7天去重-8B5CF6?style=flat-square)](#)
 [![36氪AI测评](https://img.shields.io/badge/关联生态-36氪AI测评-0EA5E9?style=flat-square)](https://36aidianping.com?channel=skills)

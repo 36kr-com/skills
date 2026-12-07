@@ -6,7 +6,7 @@
 
 **让你的 AI Agent 每天自动拉取 36氪 AI 测评最新产品实测笔记、圈子口碑与产品库直达链接**
 
-[![Version](https://img.shields.io/badge/Version-1.1.0-2563EB?style=flat-square)](#)
+[![Version](https://img.shields.io/badge/Version-1.1.4-2563EB?style=flat-square)](#)
 [![Auth](https://img.shields.io/badge/Auth-免鉴权公开CDN-10B981?style=flat-square)](#)
 [![Update](https://img.shields.io/badge/Update-每日更新_Top_20-0EA5E9?style=flat-square)](#)
 [![Website](https://img.shields.io/badge/官网-36aidianping.com-6366F1?style=flat-square)](https://36aidianping.com?channel=skills)

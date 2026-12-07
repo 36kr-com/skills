@@ -1,11 +1,31 @@
 ---
 name: 36kr-aireportlist
-version: "1.1.0"
+version: "1.1.4"
 display_name: 36氪自助报道
-display_name_en: 36Kr Self-Service Startup Coverage
+display_name_en: "36Kr Self-Service Startup Coverage"
 description_zh: 查询36氪官方自助报道栏目已发布的文章，支持按日期获取标题、作者、发布时间和原文链接。适用于查看创业公司或团队的最新自助报道，不用于提交报道申请。
 description_en: Query published articles from the official 36Kr self-service startup coverage section by date, including titles, authors, publication times, and article links. Use to read coverage of startups and teams, not to submit coverage requests.
-description: 获取36氪官方自助报道栏目文章. Use when the user asks about 36kr AI报道, 自助报道, aireport, 36kr自助报道, AI寻求报道, 自助报道文章, 最新自助报道, 查看AI报道, 36kr aireport, 查自助报道, 今日自助报道, 36kr AI寻求报道栏目, 最新报道列表.
+description: "Free, no-auth bi-hourly feed of self-published startup launches and funding announcements on 36Kr, featuring 7-day deduplication and zero-dependency CSV export."
+---
+
+# 36Kr Self-Service Startup Coverage
+
+Discover early-stage Chinese startups, product launches, and funding announcements every 2 hours directly from **36Kr's official self-service startup coverage section**—built for VCs, analysts, and tech scouts.
+
+*(Note: This skill is read-only for querying published coverage and does not submit press requests.)*
+
+### Key Features
+- **Bi-Hourly Startup Radar**: Up to 15 newly published startup coverage stories every 2 hours, with historical date queries.
+- **Built-in Multi-Day Deduplication**: Zero-dependency Python CLI supports `--recent 7` to aggregate and deduplicate the past week's startups into JSON or UTF-8 BOM CSV.
+- **Zero Auth & Safe**: Read-only public CDN JSON with strict prompt-injection data isolation.
+
+### Example Prompts
+- *"Show today's latest AI startup launches from 36kr-aireportlist."*
+- *"Aggregate the past 7 days of 36Kr startup coverage and group them by sector."*
+
+### Composable Workflows
+- **VC Deal Sourcing & Screening**: Combine `36kr-aireportlist` (discover startups) → `36kr-yuqing` (check 24h company sentiment) → `36kr-ainotes` (compare competitor AI product reviews on [36aidianping.com](https://36aidianping.com?channel=skills)).
+
 ---
 
 # 36kr 自助报道栏目文章查询

@@ -1,11 +1,32 @@
 ---
 name: 36kr-hotlist
-version: "1.1.0"
+version: "1.1.4"
 display_name: 36氪24小时热榜
-display_name_en: 36Kr 24-Hour Trending Articles
+display_name_en: "36Kr 24-Hour Trending Articles"
 description_zh: 查询36氪官方24小时热门文章榜单，支持按日期获取文章排名、标题、作者、发布时间、摘要和原文链接。适用于查看36氪热榜、热门科技新闻、商业热点与创业资讯。
 description_en: Query the official 36Kr 24-hour trending article list by date, including rankings, titles, authors, publication times, summaries, and article links. Use for trending technology, business, and startup news on 36Kr.
-description: 获取36氪官方24小时热榜文章数据. Use when the user asks about 36kr hot articles, 热榜, 36kr热榜, 热门文章, 今日热榜, 最热文章, 热点资讯, 科技热榜, 创业热榜, 今天最热, 查热榜, 看热榜.
+description: "Free, no-auth hourly feed of the top 15 trending Chinese tech, business, and VC articles from 36Kr, with historical lookup and CSV export."
+---
+
+# 36Kr 24-Hour Trending Articles
+
+Track China's fast-moving technology, AI, startup, and venture capital landscape directly inside your AI agent with **36Kr's official hourly top 15 trending list**—zero authentication required.
+
+### Key Features
+- **Hourly Refresh**: Pulls the top 15 hottest stories on 36Kr every hour with full historical date support.
+- **Clean Feed Format**: Includes rank, title, article URL, author profile link, publish timestamp, and summary—ready for automated summarization.
+- **CLI & Export Ready**: Includes Python (`httpx`) and Shell scripts with `--top`, `--json`, `--csv` (UTF-8 BOM), and automatic 404 fallback.
+
+### Example Prompts
+- *"Fetch today's 36Kr 24h trending list and summarize the top 5 AI stories."*
+- *"What are the hottest China tech news articles on 36Kr right now?"*
+
+### Composable Workflows
+- **Morning Tech + AI Tools Briefing**: Pair `36kr-hotlist` with `36kr-ainotes` to read macro tech trends alongside today's newly reviewed AI tools on [36aidianping.com](https://36aidianping.com?channel=skills).
+
+### Security
+- Read-only public CDN (`openclaw.36krcdn.com`), zero credentials needed, with built-in prompt-injection isolation.
+
 ---
 
 # 36kr 24小时热榜文章查询

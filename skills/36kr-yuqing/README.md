@@ -6,7 +6,7 @@
 
 **按企业名称或纯数字股票代码，实时检索近 24 小时全网企业舆情与情绪倾向，内置一键微信扫码绑定与企业详情直达**
 
-[![Version](https://img.shields.io/badge/Version-1.4.0-2563EB?style=flat-square)](#)
+[![Version](https://img.shields.io/badge/Version-1.4.2-2563EB?style=flat-square)](#)
 [![OS](https://img.shields.io/badge/OS-macOS%20|%20Linux%20|%20Windows-10B981?style=flat-square)](#)
 [![Window](https://img.shields.io/badge/Window-近24小时实时滚动-0EA5E9?style=flat-square)](#)
 [![36氪AI测评](https://img.shields.io/badge/关联生态-36氪AI测评-6366F1?style=flat-square)](https://36aidianping.com?channel=skills)
